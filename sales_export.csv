@@ -1,0 +1,6 @@
+order_id,  customer_name, city, amount, email
+'101','Rahul','Bangalore','50000','rahul@gmail.com'
+'103','Ayesha','Mysore','20000','null'
+'105','Sneha','Hubli','45000','null'
+'106','Arjun','Pune','18000','arjun@gmail.com'
+'108','Zoya','Pune','22000','null'
