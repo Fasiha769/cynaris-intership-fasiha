@@ -11,3 +11,19 @@ This repository contains my SQL fundamentals practice work completed during my C
 
 ### Objective
 To understand SQL fundamentals and practise basic database queries.
+## Week 1 – Day 5: Python for Data — Pandas Basics
+
+**Project:** EDA on Indian E-Commerce Dataset
+
+**Tasks completed:**
+- Loaded CSV files using Pandas.
+- Explored data using `head()`, `info()`, and `describe()`.
+- Checked city-wise order counts.
+- Selected columns and filtered sales records.
+- Checked and handled missing values.
+- Grouped sales by city.
+- Exported cleaned sales data.
+
+**Deliverable:** `project_task_day5.py`
+
+**Tools:** Python, Pandas, NumPy, VS Code.
